@@ -9,7 +9,7 @@
   </tr>
   <tr>
     <td rowspan="2" width="72%">
-      <a href="https://adiarya.com/"><img src="./assets/portfolio-redesign.png" width="100%" alt="Screenshot of Aditya Arya’s live portfolio homepage at adiarya.com"></a><br>
+      <a href="https://adiarya.com/"><img src="./assets/portfolio-4k.png" width="100%" alt="Screenshot of Aditya Arya’s live portfolio homepage at adiarya.com"></a><br>
       <a href="https://adiarya.com/"><strong>Portfolio ↗</strong></a>
     </td>
     <td width="28%">
