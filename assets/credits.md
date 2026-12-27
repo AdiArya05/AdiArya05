@@ -2,7 +2,7 @@
 
 Layout inspired by [Yash Arya’s GitHub profile](https://github.com/yasharya1/yasharya1). The public-domain paintings by Frederic Edwin Church, Albert Bierstadt and Thomas Cole and the embedded Newsreader and Inter font subsets come from [the reference panels](https://github.com/yasharya1/yasharya1/tree/main/assets).
 
-The project artwork uses Aditya Arya’s Catch and Dot screenshots and the [Klick app icon](https://github.com/AdiArya05/klick/blob/main/docs/klick-icon.png) with an illustrated menu. Tool logos are from [Simple Icons](https://simpleicons.org/).
+The project cards use Aditya Arya’s Catch and Dot screenshots and the Golden Gate Bridge hero from his [Sano website concept](https://sano-refresh.vercel.app/). Tool logos are from [Simple Icons](https://simpleicons.org/).
 
 ## Newsreader
 
